@@ -1,0 +1,106 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* corps */
+body {
+  background-color: white;
+  color: black;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* dark Mode */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+}
+
+body.dark-mode #toggle {
+  background-color: #f0f0f0;
+  color: #1a1a1a;
+}
+
+/* titres */
+h1 {
+  color: red;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-style: italic;
+  color: gray;
+  margin-bottom: 30px;
+}
+
+/* citations */
+.citation p {
+  font-weight: bold;
+  color: red;
+  background-color: #ffeaea;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 20px auto;
+  width: fit-content;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode .citation p {
+  background-color: #333;
+  color: #f0f0f0;
+}
+
+/* blocs films */
+.film-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.film-block.reverse {
+  flex-direction: row-reverse;
+}
+
+.film-block img {
+  width: 300px;
+  border-radius: 15px;
+  margin: 10px;
+}
+
+/* textes des films */
+.text-block {
+  max-width: 400px;
+  text-align: left;
+  margin: 10px;
+}
+
+.text-block h2 {
+  color: red;
+  font-size: 22px;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+body.dark-mode .text-block h2 {
+  color: #f0f0f0;
+}
+
+/* footer */
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: gray;
+  transition: color 0.3s;
+}
+
+body.dark-mode footer {
+  color: #ccc;
+}
